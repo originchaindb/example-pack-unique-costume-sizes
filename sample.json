@@ -1,0 +1,22 @@
+[
+  {
+    "id": "Coat",
+    "fit": "Large",
+    "actor": "Dara"
+  },
+  {
+    "id": "Cape",
+    "fit": "Small",
+    "actor": "Aman"
+  },
+  {
+    "id": "Hat",
+    "fit": "Large",
+    "actor": "Lina"
+  },
+  {
+    "id": "Vest",
+    "fit": "Medium",
+    "actor": "Gio"
+  }
+]
