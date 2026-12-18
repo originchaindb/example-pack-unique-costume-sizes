@@ -1,6 +1,6 @@
 # Pack unique costume sizes
 
-**Film costumes** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#2907) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#pack-unique-costume-sizes)
+**Film costumes** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#2907)
 
 **How many size labels should we print?** A costume team labels one rack for each size. Printing a label per actor would repeat sizes and waste space.
 
